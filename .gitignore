@@ -1,0 +1,13 @@
+# Generated health reports
+reports/*.txt
+
+# Log files
+*.log
+
+# Temporary editor files
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
