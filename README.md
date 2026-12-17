@@ -115,7 +115,7 @@ utilisation reaches or exceeds its configured threshold.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/linux-server-health-monitor.git
+git clone https://github.com/PraisyRobert/linux-server-health-monitor.git
 ```
 
 Navigate to the project:
